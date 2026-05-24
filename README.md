@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DevTracker
 
-## Getting Started
+Modern dashboard for tracking programming studies, technologies, and academic progress.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css)
+![Recharts](https://img.shields.io/badge/Recharts-FF6384?style=for-the-badge)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Overview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+DevTracker is a modern and interactive dashboard built to help developers and students monitor their learning journey.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The platform allows users to:
 
-## Learn More
+- Track weekly study hours
+- Manage technologies and frameworks
+- Monitor subject progress
+- Filter technologies by category and level
+- Update learning levels dynamically
+- Save all data locally in the browser
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Dashboard
+- Weekly study analytics
+- Study streak tracking
+- Progress overview
+- Technology statistics
 
-## Deploy on Vercel
+### Technologies
+- 40+ predefined technologies
+- Categories:
+  - Front-end
+  - Back-end
+  - Database
+  - Mobile
+  - Tools
+  - Data/AI
+  - Languages
+- Dynamic filters
+- Search system
+- Click-to-change skill level
+- Add new technologies
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Subjects
+- Add study subjects
+- Progress tracking
+- Hours studied
+- Remove subjects
+- Interactive sliders
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Persistence
+- LocalStorage integration
+- Automatic saving
+
+### UI
+- Responsive layout
+- Dark mode interface
+- Modern SaaS-inspired design
+- Smooth scrolling navigation
+- Interactive cards and hover effects
+
+---
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Recharts
+- Lucide React
+
+---
+
+## Project Structure
+
+```txt
+src/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components/
+│   ├── Sidebar.tsx
+│   ├── StatCard.tsx
+│   ├── SubjectCard.tsx
+│   ├── TechCard.tsx
+│   ├── WeeklyChart.tsx
+│   └── ui/
+│
+├── data/
+│   └── initialData.ts
+│
+├── lib/
+│   └── utils.ts
+│
+└── types/
+    └── index.ts
